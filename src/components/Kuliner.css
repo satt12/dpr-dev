@@ -1,0 +1,57 @@
+.kuliner-section {
+  padding: 40px 5%;
+  font-family: sans-serif;
+}
+
+.kuliner-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.kuliner-header h2 {
+  font-size: 2em;
+  color: #333;
+}
+
+.view-all-btn {
+  background-color: transparent;
+  border: 1px solid #004d40;
+  color: #004d40;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.kuliner-gallery {
+  display: flex;
+  overflow-x: auto; /* Kunci untuk scroll horizontal */
+  gap: 20px;
+  padding-bottom: 20px; /* Memberi ruang untuk scrollbar */
+}
+
+/* Menyembunyikan scrollbar bawaan (opsional, untuk estetika) */
+.kuliner-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.kuliner-item {
+  flex: 0 0 220px; /* Mencegah gambar menyusut, lebar 220px */
+  text-align: center;
+}
+
+.kuliner-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.item-name {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #333;
+}

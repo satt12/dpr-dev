@@ -1,0 +1,61 @@
+/* Styling untuk Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%; /* Menggunakan persentase agar lebih responsif */
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.navbar-logo a {
+  font-weight: 800; /* Lebih tebal */
+  font-size: 1.8rem;
+  text-decoration: none;
+  color: #333;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 2rem; /* Jarak antar link */
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+  color: #004d40; /* Warna hijau tua saat di-hover */
+}
+
+.navbar-auth {
+  display: flex;
+  gap: 1rem;
+}
+
+.navbar-auth button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.login-btn {
+  background-color: transparent;
+  color: #333;
+}
+
+.register-btn {
+  background-color: #004d40; /* Warna hijau tua */
+  color: white;
+}
+
+.register-btn:hover {
+  background-color: #00695c;
+}
